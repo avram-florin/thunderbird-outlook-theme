@@ -1,0 +1,18 @@
+{
+  "addons": {
+    "thunderlook@lexicon-software.ro": {
+      "updates": [
+        {
+          "version": "3.2.1",
+          "update_link": "https://github.com/avram-florin/thunderbird-outlook-theme/releases/download/v3.2.1/thunderlook.xpi",
+          "update_hash": "sha256:30b73373a0e3747206b1bc55c7a9d6384d174c62d70bb87d3564b17765bed4b2",
+          "applications": {
+            "gecko": {
+              "strict_min_version": "140.0"
+            }
+          }
+        }
+      ]
+    }
+  }
+}

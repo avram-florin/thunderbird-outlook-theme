@@ -36,14 +36,16 @@ Capturile sunt făcute într-un profil demo, cu mesaje inventate (`example.com`)
 - **Fereastra de scriere**: câmpurile în culorile temei și bara de formatare după modelul Brainly Text Area din Figma, cu mărimea fontului ca număr („− 13 +”, extensia).
 - **Pagina de start** (extensia): ora, data, vremea și prognoza pe 3 zile (Open-Meteo), ultimele mesaje cu steluță din Inbox, fundal din Wallhaven (fără cont) sau ilustrația Thunderbird.
 
-- **Limba**: română și engleză (`extensie/_locales`). Implicit urmează limba Thunderbird; din setările paginii de start se poate alege Română sau English. Textul listării pentru addons.thunderbird.net e în `docs/listare-amo.md`.
+- **Limba**: română și engleză (`extensie/_locales`). Implicit urmează limba Thunderbird; din setările paginii de start se poate alege Română sau English. Textul listării pentru addons.thunderbird.net e în `docs/listare-amo.md` (ATN nu primește deocamdată extensii noi cu Experiment API, așa că ThunderLook se distribuie din GitHub Releases).
 
 ## Instalare pe scurt
 
-1. În Thunderbird: **Add-ons and Themes** → rotița → **Install Add-on From File** → `thunderlook.xpi` (sau trage fișierul peste fereastra Add-ons).
-2. Tema se aplică după instalare (dacă nu, repornește Thunderbird). Dezinstalarea din Add-ons readuce aspectul Thunderbird.
-3. Dacă aveai o versiune până la 3.1 (ID-ul vechi `outlook-cards@lexicon.local`), scoate-o întâi din Add-ons: de la 3.2 ID-ul e `thunderlook@lexicon-software.ro`, iar Thunderbird le vede ca extensii diferite. Orașul și sursa fundalului se aleg din nou.
-4. Opțional, logo-ul pe scurtăturile Windows și în taskbar: dublu clic pe `iconita-windows.cmd`.
+1. Descarcă `thunderlook.xpi` din ultima versiune de pe [GitHub Releases](https://github.com/avram-florin/thunderbird-outlook-theme/releases/latest).
+2. În Thunderbird: **Add-ons and Themes** → rotița → **Install Add-on From File** → `thunderlook.xpi` (sau trage fișierul peste fereastra Add-ons) și confirmă **Add**.
+3. Tema se aplică după instalare (dacă nu, repornește Thunderbird). Dezinstalarea din Add-ons readuce aspectul Thunderbird.
+4. Actualizările vin singure: extensia verifică `updates.json` din acest repo și descarcă versiunile noi din Releases (de la 3.2.1; o versiune 3.2.0 instalată din fișier se înlocuiește o dată manual).
+5. Dacă aveai o versiune până la 3.1 (ID-ul vechi `outlook-cards@lexicon.local`), scoate-o întâi din Add-ons: de la 3.2 ID-ul e `thunderlook@lexicon-software.ro`, iar Thunderbird le vede ca extensii diferite. Orașul și sursa fundalului se aleg din nou.
+6. Opțional, logo-ul pe scurtăturile Windows și în taskbar: dublu clic pe `iconita-windows.cmd`.
 
 Dacă ai folosit versiunea veche (fișierele în `chrome\` din profil), șterge din `chrome\` fișierele `userChrome*.css`, `userContent.css` și folderul `Icons`, ca să nu se încarce tema de două ori.
 

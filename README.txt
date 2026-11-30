@@ -15,12 +15,19 @@ Fișiere
 
 Instalare
 ---------
+0. Descarcă thunderlook.xpi din ultima versiune:
+   https://github.com/avram-florin/thunderbird-outlook-theme/releases/latest
 1. Thunderbird > meniu ≡ > Add-ons and Themes > rotița > Install Add-on From File >
    thunderlook.xpi (sau trage fișierul peste fereastra Add-ons) și confirmă „Add”
    (cere acces complet, ca orice extensie „Experiment”).
 2. Tema se aplică după instalare; dacă nu, repornește Thunderbird.
 3. De la 3.2, ID-ul e thunderlook@lexicon-software.ro (înainte outlook-cards@lexicon.local).
    Versiunea veche se scoate întâi din Add-ons; orașul și fundalul se aleg din nou.
+4. Actualizări automate de la 3.2.1: extensia citește updates.json din repo și ia versiunile
+   noi din GitHub Releases (cu verificare sha256).
+Lansarea unei versiuni noi: crește "version" în extensie\manifest.json, rulează
+python tools/build.py (face thunderlook.xpi și updates.json), commit + push, apoi
+gh release create v<versiune> thunderlook.xpi.
 Nu mai trebuie copiat nimic în profil și nici preferința
 toolkit.legacyUserProfileCustomizations.stylesheets: extensia încarcă singură CSS-ul,
 ca foi de stil ale utilizatorului (nsIStyleSheetService, prin resource://outlook-theme/),
